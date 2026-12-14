@@ -1,0 +1,11 @@
+{
+  "device": "Generic Industrial VFD",
+  "protocol": "Modbus RTU",
+  "registers": [
+    {"name": "status_word", "address": 4096, "data_type": "uint16", "scale": 1.0, "unit": "bitmask", "description": "Drive status flags"},
+    {"name": "output_frequency", "address": 4097, "data_type": "uint16", "scale": 0.01, "unit": "Hz", "description": "Output electrical frequency"},
+    {"name": "dc_bus_voltage", "address": 4098, "data_type": "uint16", "scale": 0.1, "unit": "V", "description": "DC link bus voltage"},
+    {"name": "output_current", "address": 4099, "data_type": "uint16", "scale": 0.01, "unit": "A", "description": "Phase RMS current"},
+    {"name": "heatsink_temp", "address": 4100, "data_type": "int16", "scale": 0.1, "unit": "C", "description": "Heatsink temperature"}
+  ]
+}
