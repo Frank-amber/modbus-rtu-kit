@@ -1,0 +1,10 @@
+{
+  "device": "3-Phase Industrial Power Meter",
+  "protocol": "Modbus RTU",
+  "registers": [
+    {"name": "line_voltage_ab", "address": "0x0000", "data_type": "float32", "byte_order": "ABCD", "scale": 1.0, "unit": "V", "description": "Line-to-line voltage L1-L2"},
+    {"name": "phase_current_a", "address": "0x0002", "data_type": "float32", "byte_order": "CDAB", "scale": 1.0, "unit": "A", "description": "Phase A RMS current (word-swapped float32)"},
+    {"name": "active_power_kw", "address": "0x0004", "data_type": "int32", "byte_order": "ABCD", "scale": 0.001, "unit": "kW", "description": "Total active power"},
+    {"name": "total_energy_kwh", "address": "0x0006", "data_type": "uint32", "byte_order": "ABCD", "scale": 0.1, "unit": "kWh", "description": "Cumulative active energy"}
+  ]
+}

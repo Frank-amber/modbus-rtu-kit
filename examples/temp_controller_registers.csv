@@ -1,0 +1,5 @@
+name,address,data_type,scale,offset,unit,byte_order,description
+pv_temperature,0x0000,int16,0.1,0,C,ABCD,Process value temperature
+sv_setpoint,0x0001,int16,0.1,0,C,ABCD,Target temperature setpoint
+output_duty,0x0002,uint16,0.1,0,%,ABCD,PID output duty cycle
+alarm_flags,0x0003,uint16,1.0,0,bitmask,ABCD,Alarm status register

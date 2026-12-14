@@ -4,15 +4,48 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "modbus-rtu-kit"
-version = "0.1.0"
-description = "Zero-dependency Python Modbus RTU codec, register-map decoder, and mock slave simulator"
+version = "0.2.0"
+description = "Zero-dependency Python Modbus RTU/ASCII/TCP codec, frame dissector, bus-log analyzer, and mock slave simulator"
 readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.9"
 authors = [{ name = "Frank-amber" }]
+keywords = [
+    "modbus",
+    "modbus-rtu",
+    "modbus-ascii",
+    "modbus-tcp",
+    "crc16",
+    "rs485",
+    "vfd",
+    "plc",
+    "industrial-automation",
+    "embedded",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Manufacturing",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: System :: Hardware",
+    "Topic :: Utilities",
+]
 
 [project.scripts]
 modbus-kit = "modbus_rtu_kit.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Frank-amber/modbus-rtu-kit"
+Repository = "https://github.com/Frank-amber/modbus-rtu-kit"
+Issues = "https://github.com/Frank-amber/modbus-rtu-kit/issues"
+Changelog = "https://github.com/Frank-amber/modbus-rtu-kit/blob/main/CHANGELOG.md"
 
 [tool.setuptools.packages.find]
 where = ["src"]
